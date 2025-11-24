@@ -1,0 +1,2301 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/public/miniconda3/bin/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/bin/"
+      - "/usr/local/Ascend/nnae/latest/bin/"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/bin/"
+    searched_directories:
+      - "/public/miniconda3/bin/uname"
+      - "/home/s2025244046/.local/bin/uname"
+      - "/home/s2025244046/bin/uname"
+      - "/usr/local/Ascend/nnae/latest/bin/uname"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/uname"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/uname"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/uname"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/uname"
+      - "/usr/local/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The system is: Linux - 5.10.0-60.18.0.50.oe2203.aarch64 - aarch64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeUnixFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gmake"
+      - "make"
+      - "smake"
+    candidate_directories:
+      - "/public/miniconda3/bin/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/bin/"
+      - "/usr/local/Ascend/nnae/latest/bin/"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+    searched_directories:
+      - "/public/miniconda3/bin/gmake"
+      - "/home/s2025244046/.local/bin/gmake"
+      - "/home/s2025244046/bin/gmake"
+      - "/usr/local/Ascend/nnae/latest/bin/gmake"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/gmake"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/gmake"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/gmake"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/gmake"
+      - "/usr/local/bin/gmake"
+    found: "/usr/bin/gmake"
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompiler.cmake:73 (find_program)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:64 (_cmake_find_compiler)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER"
+    description: "C compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "cc"
+      - "gcc"
+      - "cl"
+      - "bcc"
+      - "xlc"
+      - "icx"
+      - "clang"
+    candidate_directories:
+      - "/public/miniconda3/bin/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/bin/"
+      - "/usr/local/Ascend/nnae/latest/bin/"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+    searched_directories:
+      - "/public/miniconda3/bin/cc"
+      - "/home/s2025244046/.local/bin/cc"
+      - "/home/s2025244046/bin/cc"
+      - "/usr/local/Ascend/nnae/latest/bin/cc"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/cc"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/cc"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/cc"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/cc"
+      - "/usr/local/bin/cc"
+    found: "/usr/bin/cc"
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/"
+    found: "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/bin/cc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/4.2.0/CompilerIdC/a.out
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/public/miniconda3/bin/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/bin/"
+      - "/usr/local/Ascend/nnae/latest/bin/"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+    found: "/usr/bin/ar"
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/public/miniconda3/bin/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/bin/"
+      - "/usr/local/Ascend/nnae/latest/bin/"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+    found: "/usr/bin/ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/public/miniconda3/bin/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/bin/"
+      - "/usr/local/Ascend/nnae/latest/bin/"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+    found: "/usr/bin/strip"
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/public/miniconda3/bin/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/bin/"
+      - "/usr/local/Ascend/nnae/latest/bin/"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+    found: "/usr/bin/ld"
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/public/miniconda3/bin/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/bin/"
+      - "/usr/local/Ascend/nnae/latest/bin/"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+    found: "/usr/bin/nm"
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/public/miniconda3/bin/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/bin/"
+      - "/usr/local/Ascend/nnae/latest/bin/"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+    found: "/usr/bin/objdump"
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/public/miniconda3/bin/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/bin/"
+      - "/usr/local/Ascend/nnae/latest/bin/"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+    found: "/usr/bin/objcopy"
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/public/miniconda3/bin/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/bin/"
+      - "/usr/local/Ascend/nnae/latest/bin/"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+    found: "/usr/bin/readelf"
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/public/miniconda3/bin/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/bin/"
+      - "/usr/local/Ascend/nnae/latest/bin/"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+    searched_directories:
+      - "/usr/bin/dlltool"
+      - "/public/miniconda3/bin/dlltool"
+      - "/home/s2025244046/.local/bin/dlltool"
+      - "/home/s2025244046/bin/dlltool"
+      - "/usr/local/Ascend/nnae/latest/bin/dlltool"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/dlltool"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/dlltool"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/dlltool"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/usr/local/sbin/dlltool"
+      - "/usr/sbin/dlltool"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/public/miniconda3/bin/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/bin/"
+      - "/usr/local/Ascend/nnae/latest/bin/"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+    found: "/usr/bin/addr2line"
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/public/miniconda3/bin/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/bin/"
+      - "/usr/local/Ascend/nnae/latest/bin/"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+    searched_directories:
+      - "/usr/bin/tapi"
+      - "/public/miniconda3/bin/tapi"
+      - "/home/s2025244046/.local/bin/tapi"
+      - "/home/s2025244046/bin/tapi"
+      - "/usr/local/Ascend/nnae/latest/bin/tapi"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/tapi"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/tapi"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/tapi"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/tapi"
+      - "/usr/local/bin/tapi"
+      - "/usr/local/sbin/tapi"
+      - "/usr/sbin/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-10.3"
+      - "gcc-ar-10"
+      - "gcc-ar10"
+      - "gcc-ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/public/miniconda3/bin/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/bin/"
+      - "/usr/local/Ascend/nnae/latest/bin/"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+    searched_directories:
+      - "/usr/bin/gcc-ar-10.3"
+      - "/public/miniconda3/bin/gcc-ar-10.3"
+      - "/home/s2025244046/.local/bin/gcc-ar-10.3"
+      - "/home/s2025244046/bin/gcc-ar-10.3"
+      - "/usr/local/Ascend/nnae/latest/bin/gcc-ar-10.3"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/gcc-ar-10.3"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-10.3"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar-10.3"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/gcc-ar-10.3"
+      - "/usr/local/bin/gcc-ar-10.3"
+      - "/usr/local/sbin/gcc-ar-10.3"
+      - "/usr/sbin/gcc-ar-10.3"
+      - "/usr/bin/gcc-ar-10"
+      - "/public/miniconda3/bin/gcc-ar-10"
+      - "/home/s2025244046/.local/bin/gcc-ar-10"
+      - "/home/s2025244046/bin/gcc-ar-10"
+      - "/usr/local/Ascend/nnae/latest/bin/gcc-ar-10"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/gcc-ar-10"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-10"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar-10"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/gcc-ar-10"
+      - "/usr/local/bin/gcc-ar-10"
+      - "/usr/local/sbin/gcc-ar-10"
+      - "/usr/sbin/gcc-ar-10"
+      - "/usr/bin/gcc-ar10"
+      - "/public/miniconda3/bin/gcc-ar10"
+      - "/home/s2025244046/.local/bin/gcc-ar10"
+      - "/home/s2025244046/bin/gcc-ar10"
+      - "/usr/local/Ascend/nnae/latest/bin/gcc-ar10"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/gcc-ar10"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar10"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar10"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/gcc-ar10"
+      - "/usr/local/bin/gcc-ar10"
+      - "/usr/local/sbin/gcc-ar10"
+      - "/usr/sbin/gcc-ar10"
+    found: "/usr/bin/gcc-ar"
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-10.3"
+      - "gcc-ranlib-10"
+      - "gcc-ranlib10"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/public/miniconda3/bin/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/bin/"
+      - "/usr/local/Ascend/nnae/latest/bin/"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+    searched_directories:
+      - "/usr/bin/gcc-ranlib-10.3"
+      - "/public/miniconda3/bin/gcc-ranlib-10.3"
+      - "/home/s2025244046/.local/bin/gcc-ranlib-10.3"
+      - "/home/s2025244046/bin/gcc-ranlib-10.3"
+      - "/usr/local/Ascend/nnae/latest/bin/gcc-ranlib-10.3"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/gcc-ranlib-10.3"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-10.3"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib-10.3"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/gcc-ranlib-10.3"
+      - "/usr/local/bin/gcc-ranlib-10.3"
+      - "/usr/local/sbin/gcc-ranlib-10.3"
+      - "/usr/sbin/gcc-ranlib-10.3"
+      - "/usr/bin/gcc-ranlib-10"
+      - "/public/miniconda3/bin/gcc-ranlib-10"
+      - "/home/s2025244046/.local/bin/gcc-ranlib-10"
+      - "/home/s2025244046/bin/gcc-ranlib-10"
+      - "/usr/local/Ascend/nnae/latest/bin/gcc-ranlib-10"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/gcc-ranlib-10"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-10"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib-10"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/gcc-ranlib-10"
+      - "/usr/local/bin/gcc-ranlib-10"
+      - "/usr/local/sbin/gcc-ranlib-10"
+      - "/usr/sbin/gcc-ranlib-10"
+      - "/usr/bin/gcc-ranlib10"
+      - "/public/miniconda3/bin/gcc-ranlib10"
+      - "/home/s2025244046/.local/bin/gcc-ranlib10"
+      - "/home/s2025244046/bin/gcc-ranlib10"
+      - "/usr/local/Ascend/nnae/latest/bin/gcc-ranlib10"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/gcc-ranlib10"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib10"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib10"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/gcc-ranlib10"
+      - "/usr/local/bin/gcc-ranlib10"
+      - "/usr/local/sbin/gcc-ranlib10"
+      - "/usr/sbin/gcc-ranlib10"
+    found: "/usr/bin/gcc-ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-583st1"
+      binary: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-583st1"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-583st1'
+        
+        Run Build Command(s): /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5af91/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5af91.dir/build.make CMakeFiles/cmTC_5af91.dir/build
+        gmake[1]: Entering directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-583st1'
+        Building C object CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o -c /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        Target: aarch64-linux-gnu
+        Configured with: ../configure --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --enable-shared --enable-threads=posix --enable-checking=release --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-linker-hash-style=gnu --enable-languages=c,c++,objc,obj-c++,fortran,lto --enable-plugin --enable-initfini-array --disable-libgcj --without-isl --without-cloog --enable-gnu-indirect-function --build=aarch64-linux-gnu --with-stage1-ldflags=' -Wl,-z,relro,-z,now' --with-boot-ldflags=' -Wl,-z,relro,-z,now' --disable-bootstrap --with-multilib-list=lp64 --enable-bolt
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 10.3.1 (GCC) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64'
+         /usr/libexec/gcc/aarch64-linux-gnu/10.3.1/cc1 -quiet -v /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeCCompilerABI.c -quiet -dumpbase CMakeCCompilerABI.c -mlittle-endian -mabi=lp64 -auxbase-strip CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o -version -o /tmp/ccVIDuRs.s
+        GNU C17 (GCC) version 10.3.1 (aarch64-linux-gnu)
+        	compiled by GNU C version 10.3.1, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.0, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/usr/lib/gcc/aarch64-linux-gnu/10.3.1/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../aarch64-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/lib/gcc/aarch64-linux-gnu/10.3.1/include
+         /usr/local/include
+         /usr/include
+        End of search list.
+        GNU C17 (GCC) version 10.3.1 (aarch64-linux-gnu)
+        	compiled by GNU C version 10.3.1, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.0, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: 1e4f3d974a6de6ff2c6ad81e9dfc27dc
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64'
+         as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o /tmp/ccVIDuRs.s
+        GNU assembler version 2.37 (aarch64-openEuler-linux) using BFD version (GNU Binutils) 2.37
+        COMPILER_PATH=/usr/libexec/gcc/aarch64-linux-gnu/10.3.1/:/usr/libexec/gcc/aarch64-linux-gnu/10.3.1/:/usr/libexec/gcc/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/10.3.1/:/usr/lib/gcc/aarch64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/aarch64-linux-gnu/10.3.1/:/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64'
+        Linking C executable cmTC_5af91
+        /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5af91.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/aarch64-linux-gnu/10.3.1/lto-wrapper
+        Target: aarch64-linux-gnu
+        Configured with: ../configure --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --enable-shared --enable-threads=posix --enable-checking=release --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-linker-hash-style=gnu --enable-languages=c,c++,objc,obj-c++,fortran,lto --enable-plugin --enable-initfini-array --disable-libgcj --without-isl --without-cloog --enable-gnu-indirect-function --build=aarch64-linux-gnu --with-stage1-ldflags=' -Wl,-z,relro,-z,now' --with-boot-ldflags=' -Wl,-z,relro,-z,now' --disable-bootstrap --with-multilib-list=lp64 --enable-bolt
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 10.3.1 (GCC) 
+        COMPILER_PATH=/usr/libexec/gcc/aarch64-linux-gnu/10.3.1/:/usr/libexec/gcc/aarch64-linux-gnu/10.3.1/:/usr/libexec/gcc/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/10.3.1/:/usr/lib/gcc/aarch64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/aarch64-linux-gnu/10.3.1/:/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_5af91' '-mlittle-endian' '-mabi=lp64'
+         /usr/libexec/gcc/aarch64-linux-gnu/10.3.1/collect2 -plugin /usr/libexec/gcc/aarch64-linux-gnu/10.3.1/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/aarch64-linux-gnu/10.3.1/lto-wrapper -plugin-opt=-fresolution=/tmp/cc3IEFoH.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux -o cmTC_5af91 /usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crt1.o /usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crti.o /usr/lib/gcc/aarch64-linux-gnu/10.3.1/crtbegin.o -L/usr/lib/gcc/aarch64-linux-gnu/10.3.1 -L/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../.. -v CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/aarch64-linux-gnu/10.3.1/crtend.o /usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crtn.o
+        collect2 version 10.3.1
+        /usr/bin/ld -plugin /usr/libexec/gcc/aarch64-linux-gnu/10.3.1/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/aarch64-linux-gnu/10.3.1/lto-wrapper -plugin-opt=-fresolution=/tmp/cc3IEFoH.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux -o cmTC_5af91 /usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crt1.o /usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crti.o /usr/lib/gcc/aarch64-linux-gnu/10.3.1/crtbegin.o -L/usr/lib/gcc/aarch64-linux-gnu/10.3.1 -L/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../.. -v CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/aarch64-linux-gnu/10.3.1/crtend.o /usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crtn.o
+        GNU ld (GNU Binutils) 2.37
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_5af91' '-mlittle-endian' '-mabi=lp64'
+        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o -o cmTC_5af91
+        gmake[1]: Leaving directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-583st1'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/include]
+          add: [/usr/local/include]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/include] ==> [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/include;/usr/local/include;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-583st1']
+        ignore line: []
+        ignore line: [Run Build Command(s): /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5af91/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_5af91.dir/build.make CMakeFiles/cmTC_5af91.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-583st1']
+        ignore line: [Building C object CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o -c /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [Target: aarch64-linux-gnu]
+        ignore line: [Configured with: ../configure --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --enable-shared --enable-threads=posix --enable-checking=release --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-linker-hash-style=gnu --enable-languages=c,c++,objc,obj-c++,fortran,lto --enable-plugin --enable-initfini-array --disable-libgcj --without-isl --without-cloog --enable-gnu-indirect-function --build=aarch64-linux-gnu --with-stage1-ldflags=' -Wl,-z,relro,-z,now' --with-boot-ldflags=' -Wl,-z,relro,-z,now' --disable-bootstrap --with-multilib-list=lp64 --enable-bolt]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 10.3.1 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64']
+        ignore line: [ /usr/libexec/gcc/aarch64-linux-gnu/10.3.1/cc1 -quiet -v /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeCCompilerABI.c -quiet -dumpbase CMakeCCompilerABI.c -mlittle-endian -mabi=lp64 -auxbase-strip CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o -version -o /tmp/ccVIDuRs.s]
+        ignore line: [GNU C17 (GCC) version 10.3.1 (aarch64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 10.3.1  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.0  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/aarch64-linux-gnu/10.3.1/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../aarch64-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/lib/gcc/aarch64-linux-gnu/10.3.1/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C17 (GCC) version 10.3.1 (aarch64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 10.3.1  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.0  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: 1e4f3d974a6de6ff2c6ad81e9dfc27dc]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64']
+        ignore line: [ as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o /tmp/ccVIDuRs.s]
+        ignore line: [GNU assembler version 2.37 (aarch64-openEuler-linux) using BFD version (GNU Binutils) 2.37]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/aarch64-linux-gnu/10.3.1/:/usr/libexec/gcc/aarch64-linux-gnu/10.3.1/:/usr/libexec/gcc/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/10.3.1/:/usr/lib/gcc/aarch64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/aarch64-linux-gnu/10.3.1/:/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64']
+        ignore line: [Linking C executable cmTC_5af91]
+        ignore line: [/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5af91.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/aarch64-linux-gnu/10.3.1/lto-wrapper]
+        ignore line: [Target: aarch64-linux-gnu]
+        ignore line: [Configured with: ../configure --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --enable-shared --enable-threads=posix --enable-checking=release --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-linker-hash-style=gnu --enable-languages=c,c++,objc,obj-c++,fortran,lto --enable-plugin --enable-initfini-array --disable-libgcj --without-isl --without-cloog --enable-gnu-indirect-function --build=aarch64-linux-gnu --with-stage1-ldflags=' -Wl,-z,relro,-z,now' --with-boot-ldflags=' -Wl,-z,relro,-z,now' --disable-bootstrap --with-multilib-list=lp64 --enable-bolt]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 10.3.1 (GCC) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/aarch64-linux-gnu/10.3.1/:/usr/libexec/gcc/aarch64-linux-gnu/10.3.1/:/usr/libexec/gcc/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/10.3.1/:/usr/lib/gcc/aarch64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/aarch64-linux-gnu/10.3.1/:/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_5af91' '-mlittle-endian' '-mabi=lp64']
+        link line: [ /usr/libexec/gcc/aarch64-linux-gnu/10.3.1/collect2 -plugin /usr/libexec/gcc/aarch64-linux-gnu/10.3.1/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/aarch64-linux-gnu/10.3.1/lto-wrapper -plugin-opt=-fresolution=/tmp/cc3IEFoH.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux -o cmTC_5af91 /usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crt1.o /usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crti.o /usr/lib/gcc/aarch64-linux-gnu/10.3.1/crtbegin.o -L/usr/lib/gcc/aarch64-linux-gnu/10.3.1 -L/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../.. -v CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/aarch64-linux-gnu/10.3.1/crtend.o /usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crtn.o]
+          arg [/usr/libexec/gcc/aarch64-linux-gnu/10.3.1/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/libexec/gcc/aarch64-linux-gnu/10.3.1/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/aarch64-linux-gnu/10.3.1/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cc3IEFoH.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib/ld-linux-aarch64.so.1] ==> ignore
+          arg [-X] ==> ignore
+          arg [-EL] ==> ignore
+          arg [-maarch64linux] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_5af91] ==> ignore
+          arg [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crt1.o] ==> obj [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crt1.o]
+          arg [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crti.o] ==> obj [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crti.o]
+          arg [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/crtbegin.o] ==> obj [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/crtbegin.o]
+          arg [-L/usr/lib/gcc/aarch64-linux-gnu/10.3.1] ==> dir [/usr/lib/gcc/aarch64-linux-gnu/10.3.1]
+          arg [-L/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64] ==> dir [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../..] ==> dir [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../..]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/crtend.o] ==> obj [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/crtend.o]
+          arg [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crtn.o] ==> obj [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crtn.o]
+        ignore line: [collect2 version 10.3.1]
+        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/aarch64-linux-gnu/10.3.1/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/aarch64-linux-gnu/10.3.1/lto-wrapper -plugin-opt=-fresolution=/tmp/cc3IEFoH.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux -o cmTC_5af91 /usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crt1.o /usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crti.o /usr/lib/gcc/aarch64-linux-gnu/10.3.1/crtbegin.o -L/usr/lib/gcc/aarch64-linux-gnu/10.3.1 -L/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../.. -v CMakeFiles/cmTC_5af91.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/aarch64-linux-gnu/10.3.1/crtend.o /usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crtn.o]
+        linker tool for 'C': /usr/bin/ld
+        collapse obj [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crt1.o] ==> [/usr/lib64/crt1.o]
+        collapse obj [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crti.o] ==> [/usr/lib64/crti.o]
+        collapse obj [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64/crtn.o] ==> [/usr/lib64/crtn.o]
+        collapse library dir [/usr/lib/gcc/aarch64-linux-gnu/10.3.1] ==> [/usr/lib/gcc/aarch64-linux-gnu/10.3.1]
+        collapse library dir [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../../../lib64] ==> [/usr/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/usr/lib/gcc/aarch64-linux-gnu/10.3.1/../../..] ==> [/usr/lib]
+        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+        implicit objs: [/usr/lib64/crt1.o;/usr/lib64/crti.o;/usr/lib/gcc/aarch64-linux-gnu/10.3.1/crtbegin.o;/usr/lib/gcc/aarch64-linux-gnu/10.3.1/crtend.o;/usr/lib64/crtn.o]
+        implicit dirs: [/usr/lib/gcc/aarch64-linux-gnu/10.3.1;/usr/lib64;/lib64;/usr/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Running the C compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld (GNU Binutils) 2.37
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CheckCCompilerFlag.cmake:105 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:13 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test C99_SUPPORTED"
+    directories:
+      source: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-wKRnx6"
+      binary: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-wKRnx6"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "C99_SUPPORTED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-wKRnx6'
+        
+        Run Build Command(s): /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_837bc/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_837bc.dir/build.make CMakeFiles/cmTC_837bc.dir/build
+        gmake[1]: Entering directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-wKRnx6'
+        Building C object CMakeFiles/cmTC_837bc.dir/src.c.o
+        /usr/bin/cc -DC99_SUPPORTED  -std=c99 -o CMakeFiles/cmTC_837bc.dir/src.c.o -c /home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-wKRnx6/src.c
+        Linking C executable cmTC_837bc
+        /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_837bc.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_837bc.dir/src.c.o -o cmTC_837bc
+        gmake[1]: Leaving directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-wKRnx6'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "libear/CMakeLists.txt:4 (check_function_exists)"
+    checks:
+      - "Looking for execve"
+    directories:
+      source: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-SU5XGZ"
+      binary: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-SU5XGZ"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -std=c99"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: "i386;x86_64"
+    buildResult:
+      variable: "HAVE_EXECVE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-SU5XGZ'
+        
+        Run Build Command(s): /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_65f9e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_65f9e.dir/build.make CMakeFiles/cmTC_65f9e.dir/build
+        gmake[1]: Entering directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-SU5XGZ'
+        Building C object CMakeFiles/cmTC_65f9e.dir/CheckFunctionExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -std=c99 -DCHECK_FUNCTION_EXISTS=execve -o CMakeFiles/cmTC_65f9e.dir/CheckFunctionExists.c.o -c /home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-SU5XGZ/CheckFunctionExists.c
+        Linking C executable cmTC_65f9e
+        /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_65f9e.dir/link.txt --verbose=1
+        /usr/bin/cc  -std=c99 -DCHECK_FUNCTION_EXISTS=execve CMakeFiles/cmTC_65f9e.dir/CheckFunctionExists.c.o -o cmTC_65f9e
+        gmake[1]: Leaving directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-SU5XGZ'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "libear/CMakeLists.txt:5 (check_function_exists)"
+    checks:
+      - "Looking for execv"
+    directories:
+      source: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-InSca1"
+      binary: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-InSca1"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -std=c99"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: "i386;x86_64"
+    buildResult:
+      variable: "HAVE_EXECV"
+      cached: true
+      stdout: |
+        Change Dir: '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-InSca1'
+        
+        Run Build Command(s): /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_82b95/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_82b95.dir/build.make CMakeFiles/cmTC_82b95.dir/build
+        gmake[1]: Entering directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-InSca1'
+        Building C object CMakeFiles/cmTC_82b95.dir/CheckFunctionExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -std=c99 -DCHECK_FUNCTION_EXISTS=execv -o CMakeFiles/cmTC_82b95.dir/CheckFunctionExists.c.o -c /home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-InSca1/CheckFunctionExists.c
+        Linking C executable cmTC_82b95
+        /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_82b95.dir/link.txt --verbose=1
+        /usr/bin/cc  -std=c99 -DCHECK_FUNCTION_EXISTS=execv CMakeFiles/cmTC_82b95.dir/CheckFunctionExists.c.o -o cmTC_82b95
+        gmake[1]: Leaving directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-InSca1'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "libear/CMakeLists.txt:6 (check_function_exists)"
+    checks:
+      - "Looking for execvpe"
+    directories:
+      source: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-58B87H"
+      binary: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-58B87H"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -std=c99"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: "i386;x86_64"
+    buildResult:
+      variable: "HAVE_EXECVPE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-58B87H'
+        
+        Run Build Command(s): /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_dd2aa/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_dd2aa.dir/build.make CMakeFiles/cmTC_dd2aa.dir/build
+        gmake[1]: Entering directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-58B87H'
+        Building C object CMakeFiles/cmTC_dd2aa.dir/CheckFunctionExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -std=c99 -DCHECK_FUNCTION_EXISTS=execvpe -o CMakeFiles/cmTC_dd2aa.dir/CheckFunctionExists.c.o -c /home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-58B87H/CheckFunctionExists.c
+        Linking C executable cmTC_dd2aa
+        /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_dd2aa.dir/link.txt --verbose=1
+        /usr/bin/cc  -std=c99 -DCHECK_FUNCTION_EXISTS=execvpe CMakeFiles/cmTC_dd2aa.dir/CheckFunctionExists.c.o -o cmTC_dd2aa
+        gmake[1]: Leaving directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-58B87H'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "libear/CMakeLists.txt:7 (check_function_exists)"
+    checks:
+      - "Looking for execvp"
+    directories:
+      source: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-rrAG1i"
+      binary: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-rrAG1i"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -std=c99"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: "i386;x86_64"
+    buildResult:
+      variable: "HAVE_EXECVP"
+      cached: true
+      stdout: |
+        Change Dir: '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-rrAG1i'
+        
+        Run Build Command(s): /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e238d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_e238d.dir/build.make CMakeFiles/cmTC_e238d.dir/build
+        gmake[1]: Entering directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-rrAG1i'
+        Building C object CMakeFiles/cmTC_e238d.dir/CheckFunctionExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -std=c99 -DCHECK_FUNCTION_EXISTS=execvp -o CMakeFiles/cmTC_e238d.dir/CheckFunctionExists.c.o -c /home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-rrAG1i/CheckFunctionExists.c
+        Linking C executable cmTC_e238d
+        /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e238d.dir/link.txt --verbose=1
+        /usr/bin/cc  -std=c99 -DCHECK_FUNCTION_EXISTS=execvp CMakeFiles/cmTC_e238d.dir/CheckFunctionExists.c.o -o cmTC_e238d
+        gmake[1]: Leaving directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-rrAG1i'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "libear/CMakeLists.txt:8 (check_function_exists)"
+    checks:
+      - "Looking for execvP"
+    directories:
+      source: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-7zSQbi"
+      binary: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-7zSQbi"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -std=c99"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: "i386;x86_64"
+    buildResult:
+      variable: "HAVE_EXECVP2"
+      cached: true
+      stdout: |
+        Change Dir: '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-7zSQbi'
+        
+        Run Build Command(s): /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6324f/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_6324f.dir/build.make CMakeFiles/cmTC_6324f.dir/build
+        gmake[1]: Entering directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-7zSQbi'
+        Building C object CMakeFiles/cmTC_6324f.dir/CheckFunctionExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -std=c99 -DCHECK_FUNCTION_EXISTS=execvP -o CMakeFiles/cmTC_6324f.dir/CheckFunctionExists.c.o -c /home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-7zSQbi/CheckFunctionExists.c
+        Linking C executable cmTC_6324f
+        /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6324f.dir/link.txt --verbose=1
+        /usr/bin/ld: CMakeFiles/cmTC_6324f.dir/CheckFunctionExists.c.o: in function `main':
+        CheckFunctionExists.c:(.text+0x10): undefined reference to `execvP'
+        collect2: error: ld returned 1 exit status
+        /usr/bin/cc  -std=c99 -DCHECK_FUNCTION_EXISTS=execvP CMakeFiles/cmTC_6324f.dir/CheckFunctionExists.c.o -o cmTC_6324f
+        gmake[1]: *** [CMakeFiles/cmTC_6324f.dir/build.make:102: cmTC_6324f] Error 1
+        gmake[1]: Leaving directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-7zSQbi'
+        gmake: *** [Makefile:134: cmTC_6324f/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "libear/CMakeLists.txt:9 (check_function_exists)"
+    checks:
+      - "Looking for exect"
+    directories:
+      source: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-dzf4ga"
+      binary: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-dzf4ga"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -std=c99"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: "i386;x86_64"
+    buildResult:
+      variable: "HAVE_EXECT"
+      cached: true
+      stdout: |
+        Change Dir: '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-dzf4ga'
+        
+        Run Build Command(s): /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2596d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2596d.dir/build.make CMakeFiles/cmTC_2596d.dir/build
+        gmake[1]: Entering directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-dzf4ga'
+        Building C object CMakeFiles/cmTC_2596d.dir/CheckFunctionExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -std=c99 -DCHECK_FUNCTION_EXISTS=exect -o CMakeFiles/cmTC_2596d.dir/CheckFunctionExists.c.o -c /home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-dzf4ga/CheckFunctionExists.c
+        Linking C executable cmTC_2596d
+        /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2596d.dir/link.txt --verbose=1
+        /usr/bin/ld: CMakeFiles/cmTC_2596d.dir/CheckFunctionExists.c.o: in function `main':
+        CheckFunctionExists.c:(.text+0x10): undefined reference to `exect'
+        collect2: error: ld returned 1 exit status
+        /usr/bin/cc  -std=c99 -DCHECK_FUNCTION_EXISTS=exect CMakeFiles/cmTC_2596d.dir/CheckFunctionExists.c.o -o cmTC_2596d
+        gmake[1]: *** [CMakeFiles/cmTC_2596d.dir/build.make:102: cmTC_2596d] Error 1
+        gmake[1]: Leaving directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-dzf4ga'
+        gmake: *** [Makefile:134: cmTC_2596d/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "libear/CMakeLists.txt:10 (check_function_exists)"
+    checks:
+      - "Looking for execl"
+    directories:
+      source: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-quxshB"
+      binary: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-quxshB"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -std=c99"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: "i386;x86_64"
+    buildResult:
+      variable: "HAVE_EXECL"
+      cached: true
+      stdout: |
+        Change Dir: '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-quxshB'
+        
+        Run Build Command(s): /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_54036/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_54036.dir/build.make CMakeFiles/cmTC_54036.dir/build
+        gmake[1]: Entering directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-quxshB'
+        Building C object CMakeFiles/cmTC_54036.dir/CheckFunctionExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -std=c99 -DCHECK_FUNCTION_EXISTS=execl -o CMakeFiles/cmTC_54036.dir/CheckFunctionExists.c.o -c /home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-quxshB/CheckFunctionExists.c
+        Linking C executable cmTC_54036
+        /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_54036.dir/link.txt --verbose=1
+        /usr/bin/cc  -std=c99 -DCHECK_FUNCTION_EXISTS=execl CMakeFiles/cmTC_54036.dir/CheckFunctionExists.c.o -o cmTC_54036
+        gmake[1]: Leaving directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-quxshB'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "libear/CMakeLists.txt:11 (check_function_exists)"
+    checks:
+      - "Looking for execlp"
+    directories:
+      source: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-bgFziE"
+      binary: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-bgFziE"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -std=c99"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: "i386;x86_64"
+    buildResult:
+      variable: "HAVE_EXECLP"
+      cached: true
+      stdout: |
+        Change Dir: '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-bgFziE'
+        
+        Run Build Command(s): /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_16ffb/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_16ffb.dir/build.make CMakeFiles/cmTC_16ffb.dir/build
+        gmake[1]: Entering directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-bgFziE'
+        Building C object CMakeFiles/cmTC_16ffb.dir/CheckFunctionExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -std=c99 -DCHECK_FUNCTION_EXISTS=execlp -o CMakeFiles/cmTC_16ffb.dir/CheckFunctionExists.c.o -c /home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-bgFziE/CheckFunctionExists.c
+        Linking C executable cmTC_16ffb
+        /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_16ffb.dir/link.txt --verbose=1
+        /usr/bin/cc  -std=c99 -DCHECK_FUNCTION_EXISTS=execlp CMakeFiles/cmTC_16ffb.dir/CheckFunctionExists.c.o -o cmTC_16ffb
+        gmake[1]: Leaving directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-bgFziE'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "libear/CMakeLists.txt:12 (check_function_exists)"
+    checks:
+      - "Looking for execle"
+    directories:
+      source: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-kXKUsl"
+      binary: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-kXKUsl"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -std=c99"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: "i386;x86_64"
+    buildResult:
+      variable: "HAVE_EXECLE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-kXKUsl'
+        
+        Run Build Command(s): /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4bdb4/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_4bdb4.dir/build.make CMakeFiles/cmTC_4bdb4.dir/build
+        gmake[1]: Entering directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-kXKUsl'
+        Building C object CMakeFiles/cmTC_4bdb4.dir/CheckFunctionExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -std=c99 -DCHECK_FUNCTION_EXISTS=execle -o CMakeFiles/cmTC_4bdb4.dir/CheckFunctionExists.c.o -c /home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-kXKUsl/CheckFunctionExists.c
+        Linking C executable cmTC_4bdb4
+        /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4bdb4.dir/link.txt --verbose=1
+        /usr/bin/cc  -std=c99 -DCHECK_FUNCTION_EXISTS=execle CMakeFiles/cmTC_4bdb4.dir/CheckFunctionExists.c.o -o cmTC_4bdb4
+        gmake[1]: Leaving directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-kXKUsl'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "libear/CMakeLists.txt:13 (check_function_exists)"
+    checks:
+      - "Looking for posix_spawn"
+    directories:
+      source: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-AH67Xf"
+      binary: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-AH67Xf"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -std=c99"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: "i386;x86_64"
+    buildResult:
+      variable: "HAVE_POSIX_SPAWN"
+      cached: true
+      stdout: |
+        Change Dir: '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-AH67Xf'
+        
+        Run Build Command(s): /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_adb5c/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_adb5c.dir/build.make CMakeFiles/cmTC_adb5c.dir/build
+        gmake[1]: Entering directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-AH67Xf'
+        Building C object CMakeFiles/cmTC_adb5c.dir/CheckFunctionExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -std=c99 -DCHECK_FUNCTION_EXISTS=posix_spawn -o CMakeFiles/cmTC_adb5c.dir/CheckFunctionExists.c.o -c /home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-AH67Xf/CheckFunctionExists.c
+        Linking C executable cmTC_adb5c
+        /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_adb5c.dir/link.txt --verbose=1
+        /usr/bin/cc  -std=c99 -DCHECK_FUNCTION_EXISTS=posix_spawn CMakeFiles/cmTC_adb5c.dir/CheckFunctionExists.c.o -o cmTC_adb5c
+        gmake[1]: Leaving directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-AH67Xf'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "libear/CMakeLists.txt:14 (check_function_exists)"
+    checks:
+      - "Looking for posix_spawnp"
+    directories:
+      source: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-WGAgUz"
+      binary: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-WGAgUz"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -std=c99"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: "i386;x86_64"
+    buildResult:
+      variable: "HAVE_POSIX_SPAWNP"
+      cached: true
+      stdout: |
+        Change Dir: '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-WGAgUz'
+        
+        Run Build Command(s): /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_8dfb2/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_8dfb2.dir/build.make CMakeFiles/cmTC_8dfb2.dir/build
+        gmake[1]: Entering directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-WGAgUz'
+        Building C object CMakeFiles/cmTC_8dfb2.dir/CheckFunctionExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -std=c99 -DCHECK_FUNCTION_EXISTS=posix_spawnp -o CMakeFiles/cmTC_8dfb2.dir/CheckFunctionExists.c.o -c /home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-WGAgUz/CheckFunctionExists.c
+        Linking C executable cmTC_8dfb2
+        /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8dfb2.dir/link.txt --verbose=1
+        /usr/bin/cc  -std=c99 -DCHECK_FUNCTION_EXISTS=posix_spawnp CMakeFiles/cmTC_8dfb2.dir/CheckFunctionExists.c.o -o cmTC_8dfb2
+        gmake[1]: Leaving directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-WGAgUz'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "libear/CMakeLists.txt:15 (check_symbol_exists)"
+    checks:
+      - "Looking for _NSGetEnviron"
+    directories:
+      source: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-WAwpZa"
+      binary: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-WAwpZa"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -std=c99"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: "i386;x86_64"
+    buildResult:
+      variable: "HAVE_NSGETENVIRON"
+      cached: true
+      stdout: |
+        Change Dir: '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-WAwpZa'
+        
+        Run Build Command(s): /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_268d7/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_268d7.dir/build.make CMakeFiles/cmTC_268d7.dir/build
+        gmake[1]: Entering directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-WAwpZa'
+        Building C object CMakeFiles/cmTC_268d7.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -std=c99  -o CMakeFiles/cmTC_268d7.dir/CheckSymbolExists.c.o -c /home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-WAwpZa/CheckSymbolExists.c
+        /home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-WAwpZa/CheckSymbolExists.c:2:10: fatal error: crt_externs.h: No such file or directory
+            2 | #include <crt_externs.h>
+              |          ^~~~~~~~~~~~~~~
+        compilation terminated.
+        gmake[1]: *** [CMakeFiles/cmTC_268d7.dir/build.make:81: CMakeFiles/cmTC_268d7.dir/CheckSymbolExists.c.o] Error 1
+        gmake[1]: Leaving directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-WAwpZa'
+        gmake: *** [Makefile:134: cmTC_268d7/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "libear/CMakeLists.txt:17 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-SrgFBN"
+      binary: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-SrgFBN"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -std=c99"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: "i386;x86_64"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-SrgFBN'
+        
+        Run Build Command(s): /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_731c1/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_731c1.dir/build.make CMakeFiles/cmTC_731c1.dir/build
+        gmake[1]: Entering directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-SrgFBN'
+        Building C object CMakeFiles/cmTC_731c1.dir/src.c.o
+        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD -D_GNU_SOURCE  -std=c99  -o CMakeFiles/cmTC_731c1.dir/src.c.o -c /home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-SrgFBN/src.c
+        Linking C executable cmTC_731c1
+        /home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_731c1.dir/link.txt --verbose=1
+        /usr/bin/cc  -std=c99  CMakeFiles/cmTC_731c1.dir/src.c.o -o cmTC_731c1
+        gmake[1]: Leaving directory '/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/CMakeScratch/TryCompile-SrgFBN'
+        
+      exitCode: 0
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/FindPythonInterp.cmake:144 (find_program)"
+      - "bear/CMakeLists.txt:1 (include)"
+    mode: "program"
+    variable: "PYTHON_EXECUTABLE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    candidate_directories:
+      - "/public/miniconda3/bin/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/bin/"
+      - "/usr/local/Ascend/nnae/latest/bin/"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/sbin/"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/.local/sbin/"
+      - "/home/s2025244046/.local/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data"
+        - "/home/s2025244046/.local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/share/cmake-4.2/Modules/FindPythonInterp.cmake:174 (find_program)"
+      - "bear/CMakeLists.txt:1 (include)"
+    mode: "program"
+    variable: "PYTHON_EXECUTABLE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "python3.9"
+    candidate_directories:
+      - "/public/miniconda3/bin/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/bin/"
+      - "/usr/local/Ascend/nnae/latest/bin/"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/sbin/"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/.local/sbin/"
+      - "/home/s2025244046/.local/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+    searched_directories:
+      - "/public/miniconda3/bin/python3.9"
+      - "/home/s2025244046/.local/bin/python3.9"
+      - "/home/s2025244046/bin/python3.9"
+      - "/usr/local/Ascend/nnae/latest/bin/python3.9"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/python3.9"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/python3.9"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/python3.9"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/python3.9"
+      - "/usr/local/bin/python3.9"
+    found: "/usr/bin/python3.9"
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data"
+        - "/home/s2025244046/.local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "test/CMakeLists.txt:9 (find_program)"
+    mode: "program"
+    variable: "LIT_EXECUTABLE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lit"
+    candidate_directories:
+      - "/public/miniconda3/bin/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/bin/"
+      - "/usr/local/Ascend/nnae/latest/bin/"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/sbin/"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/"
+      - "/home/s2025244046/.local/bin/"
+      - "/home/s2025244046/.local/sbin/"
+      - "/home/s2025244046/.local/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+    searched_directories:
+      - "/public/miniconda3/bin/lit"
+      - "/home/s2025244046/.local/bin/lit"
+      - "/home/s2025244046/bin/lit"
+      - "/usr/local/Ascend/nnae/latest/bin/lit"
+      - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin/lit"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/lit"
+      - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/lit"
+      - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/lit"
+      - "/usr/local/bin/lit"
+      - "/usr/bin/lit"
+      - "/usr/local/sbin/lit"
+      - "/usr/sbin/lit"
+      - "/usr/local/bin/lit"
+      - "/usr/local/sbin/lit"
+      - "/usr/local/lit"
+      - "/usr/bin/lit"
+      - "/usr/sbin/lit"
+      - "/usr/lit"
+      - "/bin/lit"
+      - "/sbin/lit"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/bin/lit"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/sbin/lit"
+      - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data/lit"
+      - "/home/s2025244046/.local/bin/lit"
+      - "/home/s2025244046/.local/sbin/lit"
+      - "/home/s2025244046/.local/lit"
+      - "/usr/X11R6/bin/lit"
+      - "/usr/X11R6/sbin/lit"
+      - "/usr/X11R6/lit"
+      - "/usr/pkg/bin/lit"
+      - "/usr/pkg/sbin/lit"
+      - "/usr/pkg/lit"
+      - "/opt/bin/lit"
+      - "/opt/sbin/lit"
+      - "/opt/lit"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data"
+        - "/home/s2025244046/.local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "shell-completion/bash/CMakeLists.txt:1 (find_package)"
+    name: "bash-completion"
+    configs:
+      -
+        filename: "bash-completionConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "bash-completion-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "bash-completion"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/pkgRedirects/bash-completionConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/s2025244046/hccl_test/Bear-2.4.4/build/CMakeFiles/pkgRedirects/bash-completion-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/s2025244046/.local/bash-completionConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/s2025244046/.local/bash-completion-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/s2025244046/bash-completionConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/s2025244046/bash-completion-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/local/Ascend/nnae/latest/bash-completionConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/local/Ascend/nnae/latest/bash-completion-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bash-completionConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bash-completion-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/bash-completionConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/bash-completion-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/bash-completionConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli/bash-completion-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/bash-completionConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli/bash-completion-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/local/bash-completionConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/local/bash-completion-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/bash-completionConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/bash-completion-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/share/cmake/bash-completion/bash-completionConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/usr/share/cmake/bash-completion/bash-completion-config.cmake"
+      mode: "config"
+      version: "2.11"
+    search_context:
+      ENV{PATH}:
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/s2025244046/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/s2025244046/.vscode-server/cli/servers/Stable-1e3c50d64110be466c0b4a45222e81d2c9352888/server/bin/remote-cli"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/public/miniconda3/bin"
+        - "/home/s2025244046/.local/bin"
+        - "/home/s2025244046/bin"
+        - "/usr/local/Ascend/nnae/latest/bin"
+        - "/usr/local/Ascend/nnae/latest/compiler/ccec_compiler/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+      CMAKE_INSTALL_PREFIX: "/home/s2025244046/.local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/s2025244046/.local/lib/python3.9/site-packages/cmake/data"
+        - "/home/s2025244046/.local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+...

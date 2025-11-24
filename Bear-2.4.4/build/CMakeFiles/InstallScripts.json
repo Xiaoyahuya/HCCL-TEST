@@ -1,0 +1,13 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/s2025244046/hccl_test/Bear-2.4.4/build/cmake_install.cmake",
+		"/home/s2025244046/hccl_test/Bear-2.4.4/build/libear/cmake_install.cmake",
+		"/home/s2025244046/hccl_test/Bear-2.4.4/build/bear/cmake_install.cmake",
+		"/home/s2025244046/hccl_test/Bear-2.4.4/build/test/cmake_install.cmake",
+		"/home/s2025244046/hccl_test/Bear-2.4.4/build/man/cmake_install.cmake",
+		"/home/s2025244046/hccl_test/Bear-2.4.4/build/shell-completion/cmake_install.cmake",
+		"/home/s2025244046/hccl_test/Bear-2.4.4/build/shell-completion/bash/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
